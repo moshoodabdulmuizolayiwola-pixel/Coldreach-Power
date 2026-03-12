@@ -1,0 +1,165 @@
+{
+  "id": "/?source=pwa",
+  "name": "Cold Reach Pro",
+  "short_name": "ColdReach",
+  "start_url": "/",
+  "display": "standalone",
+  "display_override": ["tabbed", "window-controls-overlay", "minimal-ui"],
+  "tab_strip": {
+    "home_tab": {
+      "icons": [
+        {
+          "src": "https://api.dicebear.com/9.x/initials/png?seed=CR&backgroundColor=2563eb&textColor=ffffff&size=192",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ],
+      "visibility": "auto"
+    }
+  },
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "description": "The ultimate high-performance cold outreach platform for lead generation and sales automation.",
+  "orientation": "portrait",
+  "scope": "/",
+  "lang": "en-US",
+  "dir": "ltr",
+  "categories": ["business", "productivity", "utilities"],
+  "prefer_related_applications": false,
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.coldreach.pro",
+      "id": "com.coldreach.pro"
+    }
+  ],
+  "iarc_rating_id": "e84b0fa5-e9ac-471f-9513-112447c9958b",
+  "handle_links": "preferred",
+  "icons": [
+    {
+      "src": "https://api.dicebear.com/9.x/initials/png?seed=CR&backgroundColor=2563eb&textColor=ffffff&size=192",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://api.dicebear.com/9.x/initials/png?seed=CR&backgroundColor=2563eb&textColor=ffffff&size=512",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://api.dicebear.com/9.x/initials/png?seed=CR&backgroundColor=2563eb&textColor=ffffff&size=512",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "https://placehold.co/1280x720/f8fafc/2563eb/png?text=Cold+Reach+Desktop",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Cold Reach Pro Desktop Dashboard"
+    },
+    {
+      "src": "https://placehold.co/750x1334/f8fafc/2563eb/png?text=Cold+Reach+Mobile",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Cold Reach Pro Mobile View"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "New Campaign",
+      "short_name": "Campaign",
+      "description": "Start a new outreach campaign",
+      "url": "/?tab=campaigns",
+      "icons": [
+        {
+          "src": "https://api.dicebear.com/9.x/initials/png?seed=CR&backgroundColor=2563eb&textColor=ffffff&size=192",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "Manual Sender",
+      "short_name": "Send",
+      "description": "Open the manual sending view",
+      "url": "/?tab=manual-send",
+      "icons": [
+        {
+          "src": "https://api.dicebear.com/9.x/initials/png?seed=CR&backgroundColor=2563eb&textColor=ffffff&size=192",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    }
+  ],
+  "file_handlers": [
+    {
+      "action": "/",
+      "accept": {
+        "text/csv": [".csv"]
+      }
+    }
+  ],
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  },
+  "protocol_handlers": [
+    {
+      "protocol": "web+coldreach",
+      "url": "/?action=%s"
+    }
+  ],
+  "share_target": {
+    "action": "/",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+  "note_taking": {
+    "new_note_url": "/?tab=campaigns"
+  },
+  "widgets": [
+    {
+      "name": "Cold Reach Stats",
+      "short_name": "Stats",
+      "description": "View your outreach velocity",
+      "tag": "coldreach-stats",
+      "template_url": "widget-template.json",
+      "ms_ac_template": "widget-template.json",
+      "data_url": "widget-data.json",
+      "type": "application/json",
+      "screenshots": [
+        {
+          "src": "https://placehold.co/300x300/f8fafc/2563eb/png?text=Stats",
+          "sizes": "300x300",
+          "type": "image/png",
+          "label": "Stats Widget"
+        }
+      ],
+      "icons": [
+        {
+          "src": "https://api.dicebear.com/9.x/initials/png?seed=CR&backgroundColor=2563eb&textColor=ffffff&size=192",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ],
+      "auth_base_url": "/",
+      "update": 86400
+    }
+  ]
+}
